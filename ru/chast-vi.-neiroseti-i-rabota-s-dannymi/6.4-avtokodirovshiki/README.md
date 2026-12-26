@@ -91,7 +91,7 @@ $$
 
 ### Визуализация&#x20;
 
-<figure><img src="../.gitbook/assets/6.4-1_autoencoder-circuit-diagram.png" alt=""><figcaption><p>Рис. 6.4-1. Схема автокодировщика<em>: вход → encoder → латентное пространство → decoder → восстановленный выход</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/6.4-1_autoencoder-circuit-diagram.png" alt=""><figcaption><p>Рис. 6.4-1. Схема автокодировщика<em>: вход → encoder → латентное пространство → decoder → восстановленный выход</em></p></figcaption></figure>
 
 ### Что на самом деле хранится в latent space?
 
@@ -272,7 +272,7 @@ $$
 
 ### Визуализация латентного пространства
 
-<figure><img src="../.gitbook/assets/6.4-2_2d-latent-space-visualization.png" alt=""><figcaption><p>Рис. 6.4-2. <em>Точки в 2D latent space, где похожие объекты расположены рядом</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/6.4-2_2d-latent-space-visualization.png" alt=""><figcaption><p>Рис. 6.4-2. <em>Точки в 2D latent space, где похожие объекты расположены рядом</em></p></figcaption></figure>
 
 ### Где это применяется
 
